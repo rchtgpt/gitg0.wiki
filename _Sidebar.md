@@ -1,0 +1,1 @@
+**Link to the package on NPM: [https://www.npmjs.com/package/gitg0](https://www.npmjs.com/package/gitg0) :rocket:**
