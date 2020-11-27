@@ -12,6 +12,8 @@ npm test
 
 The tests are located in the [`test`](https://github.com/dotrachit/gitg0/tree/main/test) folder. 
 
+![00](https://user-images.githubusercontent.com/41234408/100485392-ddd1d780-3125-11eb-9e90-63e4762a3358.png)
+
 ## Actions :dart: 
 
 To ensure that the tests are run and nothing is broken for each PR we are also making use of GitHub Actions. We are using the following actions: 
