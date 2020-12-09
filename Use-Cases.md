@@ -1,4 +1,4 @@
-gitg0 is a CLI tool that makes the lives of both project maintainers and contributors easy 😌. How does gitg0 do that❓
+Gitg0 is a CLI tool that makes the lives of both project maintainers and contributors easy 😌. How does gitg0 do that❓
 
 ### For open-source contributors and developers 👨‍💻
 
