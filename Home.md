@@ -6,3 +6,4 @@ Table of contents:
 - [CLI Commands](https://github.com/dotrachit/gitg0/wiki/CLI-Commands)
 - [Tests and Actions](https://github.com/dotrachit/gitg0/wiki/Testing-and-Actions)
 - [Extra Configurations](https://github.com/dotrachit/gitg0/wiki/Extra-Configurations)
+- [Frequently Asked Questions](https://github.com/dotrachit/gitg0/wiki/Frequently-Asked-Questions)
